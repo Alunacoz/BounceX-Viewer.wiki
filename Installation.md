@@ -5,34 +5,9 @@
 - Python 3.x
 - pip
 
+If you try and run it without python installed, it will let you know!
+
 ## Installation
-
-1. **Create a Python virtual environment:**
-
-   ```bash
-   python -m venv venv
-   ```
-
-2. **Activate the virtual environment:**
-
-   **Linux & Mac:**
-
-   ```bash
-   source ./venv/bin/activate
-   ```
-
-   **Windows:**
-
-   ```bash
-   venv\Scripts\activate
-   ```
-
-3. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-## Running the Server
 
 ### Using the Start Script (Recommended)
 
@@ -44,10 +19,14 @@ This starts both the main site AND the manager.
    chmod +x StartWebsite.sh
    ./StartWebsite.sh
    ```
+Note: On Mac, you may run into Gatekeeper. Right click StartWebsite.sh -> Open then confirm!
 
    **Windows:**
 
    This is ⚠️UNTESTED⚠️ because I don't use Windows :]
+
+Simply double click StartWebsite.bat to run it!
+
 
    ```bash
    StartWebsite.bat
@@ -56,6 +35,14 @@ This starts both the main site AND the manager.
 This script automatically activates the virtual environment and starts the website.
 
 ### Manual Start
+
+For first time setup, you will need to create a venv and install the requirements by hand:
+
+```bash
+python -m venv venv
+source ./venv/bin/activate
+pip install -r requirements.txt
+```
 
 If you prefer to start the server manually:
 
