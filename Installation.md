@@ -1,6 +1,6 @@
 ## Prerequisites
 
-If you do NOT have Python installed, it will ask you if you'd like to install it!
+If you do NOT have Python installed, it will ask you if you'd like to install it! This feature is experimental, feedback appreciated (both if it works or if it doesn't work!)
 
 - Python 3.x
 - pip
