@@ -15,6 +15,7 @@ This starts both the main site AND the manager.
 
    **Linux & Mac:**
 
+Double click StartWebsite.sh or in a terminal:
    ```bash
    chmod +x StartWebsite.sh
    ./StartWebsite.sh
