@@ -109,3 +109,21 @@ If you want to access it from another device on your local network:
 ```
 http://[YOURLOCALIPHERE]:8000
 ```
+
+## Adding Videos (Automatic) (Recommended)
+
+### 1. Download a valid package for this website. 
+
+The source could really be anyone, but the [DH Discord Server](https://discord.gg/Y8YdgmH8Ka) is likely a good place to start.
+You will know it's valid where the root of the .zip (when you double click it) just contains a video and or playlist folder.
+
+### 2. Visit the manager and drag the .zip in
+
+In the navigation bar of the website, open "Manager" and drag the .zip into the window, or click the import .zip button.
+
+### 3. Verify that your new videos are at the top of the list!
+
+You can drag the videos/playlists up and down to change the order they appear.
+
+
+And you're done! You now have everything set up and can import videos. If you would like to learn how to **manually** install videos or **create** new packages, go here.
