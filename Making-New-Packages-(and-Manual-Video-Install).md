@@ -52,11 +52,18 @@ There are a handful of "special" tags which make it easy to filter. You can see 
 - Compilation (If there are multiple MAIN songs in the video, use this)
 - No Song
 
-### 6. Playback Behavior
+#### All other tags
+Anything else you feel is relevant. Here are some suggestions:
+- Content descriptors/tags
+- Song name(s) (if not provided in the title or elsewhere)
 
-- The path plays immediately in perfect sync with the video
-- No offset function is currently available, so make sure the path is synced to the video. There is a tool in the Tools folder to add some offset, but it requires some extra setup.
+### 6. Additional Tools
+
+In the Tools folder, there are 2 files:
+- offset.sh allows you to add or remove frames from the start of a video using ffmpeg
+- splitbx.py allows you to split a .bx file into multiple parts. This is helpful if you have a long video with 3 songs but just 1 path and want to split them up into paths for individual songs.
+You can find their usage in their source code.
 
 ### 7. Packaging for sharing
 When creating a package to share, ONLY include a videos and/or playlists folder in the root directory of the .zip.
-Omit any files other than the 4 needed, so do NOT include manifest.json.
+Omit any files other than the ones needed, so do NOT include manifest.json.
