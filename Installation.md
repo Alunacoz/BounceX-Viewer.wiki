@@ -1,11 +1,11 @@
-## Getting Started
 
-### Prerequisites
+
+## Prerequisites
 
 - Python 3.x
 - pip
 
-### Installation
+## Installation
 
 1. **Create a Python virtual environment:**
 
@@ -32,9 +32,9 @@
    pip install -r requirements.txt
    ```
 
-### Running the Server
+## Running the Server
 
-#### Using the Start Script (Recommended)
+### Using the Start Script (Recommended)
 
 This starts both the main site AND the manager.
 
@@ -55,7 +55,7 @@ This starts both the main site AND the manager.
 
 This script automatically activates the virtual environment and starts the website.
 
-#### Manual Start
+### Manual Start
 
 If you prefer to start the server manually:
 
@@ -98,7 +98,7 @@ There's probably a better way to do this, but this is the simplest. Let me know 
 python -m RangeHTTPServer 8000
 ```
 
-### Accessing the Website
+## Accessing the Website
 
 Once the server is running, open your browser and navigate to:
 
