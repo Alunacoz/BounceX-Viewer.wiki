@@ -1,11 +1,9 @@
-
-
 ## Prerequisites
+
+If you do NOT have Python installed, it will ask you if you'd like to install it!
 
 - Python 3.x
 - pip
-
-If you try and run it without python installed, it will let you know!
 
 ## Installation
 
