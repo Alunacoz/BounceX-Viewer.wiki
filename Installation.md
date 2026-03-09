@@ -26,7 +26,7 @@ Note: On Mac, you may run into Gatekeeper. Right click StartWebsite.sh -> Open t
 
 Simply double click StartWebsite.bat to run it!
 
-
+Or in a command line:
    ```bash
    StartWebsite.bat
    ```
