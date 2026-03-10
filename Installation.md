@@ -39,6 +39,8 @@ Or in a command line:
 
 This script automatically activates the virtual environment and starts the website.
 
+...and you're done! Now [add some videos](#adding-videos-automatic-recommended)!
+
 ### Manual Start
 
 For first time setup, you will need to create a venv and install the requirements by hand:
