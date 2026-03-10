@@ -1,3 +1,9 @@
+## Download the files
+
+Download the [Latest Release](https://github.com/Alunacoz/BounceX-Viewer/releases)!
+
+You should download the latest Source code (zip), then unzip it where you'd like to install!
+
 ## Prerequisites
 
 If you do NOT have Python installed, it will ask you if you'd like to install it! This feature is experimental, feedback appreciated (both if it works or if it doesn't work!)
