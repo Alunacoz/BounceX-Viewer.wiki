@@ -28,14 +28,14 @@ Note: On Mac, you may run into Gatekeeper. Right click StartWebsite.sh -> Open t
 
    **Windows:**
 
-   This is ⚠️UNTESTED⚠️ because I don't use Windows :]
-
 Simply double click StartWebsite.bat to run it!
 
 Or in a command line:
    ```bash
    StartWebsite.bat
    ```
+
+If you do not have python, it will prompt you to install it. After it installs, close the window and restart StartWebsite.bat and it should work!
 
 This script automatically activates the virtual environment and starts the website.
 
