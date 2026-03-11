@@ -45,7 +45,7 @@ Multi-Difficulty = If you have multiple paths and they are different difficultie
 ```
 
 - BPM, optional, the BPM of the song. Doesn't actually affect anything but it's nice to know sometimes!
-- Offset, optional, how many seconds to wait before starting the .bx path in SECONDS. You can use partial seconds (i.e 1.5 seconds)
+- Offset, optional, how many milliseconds to wait before starting the .bx path. (Remember 2000 ms = 2 seconds!)
 
 ## Description
 The description allows you to write what you like, the only thing I'd like to note is that you can embed links like so:
