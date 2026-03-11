@@ -71,3 +71,6 @@ And it's packaged! You can include as many folders as you'd like in this part as
 videos/your-folder
 videos/your-folder-2
 ```
+
+# Playlists
+Playlists currently do NOT have the same package creation tool. It will be coming shortly if you're reading this. You can either reverse engineer the example (it's not hard at all honestly) or wait until the update for the manager is created!
