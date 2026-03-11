@@ -1,4 +1,4 @@
-I HIGHLY suggest using the built in package creation in the manager to streamline this process.
+I HIGHLY suggest using the [built in package creation](https://github.com/Alunacoz/BounceX-Viewer/wiki/Making-New-Packages) in the manager to streamline this process.
 
 To manually add custom video content or create new packages, follow these steps:
 
