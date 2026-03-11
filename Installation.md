@@ -119,5 +119,13 @@ In the navigation bar of the website, open "Manager" and drag the .zip into the 
 
 You can drag the videos/playlists up and down to change the order they appear.
 
-
 And you're done! You now have everything set up and can import videos. If you would like to learn how to **manually** install videos or **create** new packages, go [here](https://github.com/Alunacoz/BounceX-Viewer/wiki/Making-New-Packages-(and-Manual-Video-Install)).
+
+## Troubleshooting:
+
+If you run into any issues, try a hard refresh:
+
+**Windows/Linux:** `Ctrl + Shift + R`  
+**Mac:** `Cmd + Shift + R`
+
+This resolves most caching issues that may occur. This also may erase some settings.
