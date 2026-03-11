@@ -1,7 +1,7 @@
 # Making New Videos
 Starting with BounceX Viewer 2.0, you can now create new videos within the manager!
 
-<img width="823" height="1393" alt="image" src="https://github.com/user-attachments/assets/149e029b-5cc3-491c-a36a-f59de6cbd829" />
+<img width="814" height="1383" alt="image" src="https://github.com/user-attachments/assets/9269ae65-645a-41cc-bf88-a2865f2519d2" />
 
 
 # Package Files
