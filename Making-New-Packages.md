@@ -1,7 +1,8 @@
 # Making New Videos
 Starting with BounceX Viewer 2.0, you can now create new videos within the manager!
 
-<img width="831" height="1238" alt="manager interface" src="https://github.com/user-attachments/assets/e7122330-68bb-4dca-a7d3-413d2a9c9930" />
+<img width="823" height="1393" alt="image" src="https://github.com/user-attachments/assets/149e029b-5cc3-491c-a36a-f59de6cbd829" />
+
 
 # Package Files
 
@@ -27,4 +28,46 @@ Hard - Alunacoz
 # Metadata
 - Video Creator, the source of the video. I'd also recommend linking to the source in the description.
 - Path Creator, the creator of the .bx path. If you have multiple creators, prioritize whoever's path is the default.
+- Video Type, optional, See the dropdown for options. Typically what the source video's main path source is. For most projects here, it'll be BounceX with converts from other script types falling into the other categories.
+- Difficulty, optional, Subjective, but my rule of thumb is:
+```
+Easy = Warmup, very low depth and/or slow overall.
+Medium = Normal, moderate speed, has full insertions but not many fast plunges (all the way in, all the way out)
+Hard = Like normal but slightly faster and/or features sections of high intensity plunges
+Extreme = Features extended sections of incredibly fast plunges
+Multi-Difficulty = If you have multiple paths and they are different difficulties, I recommend selecting this one.
+```
+- Song Quantity, number of songs:
+```
+0 = No Song
+1 = Single Song
+2+ = Compilation
+```
+
 - BPM, optional, the BPM of the song. Doesn't actually affect anything but it's nice to know sometimes!
+- Offset, optional, how many seconds to wait before starting the .bx path in SECONDS. You can use partial seconds (i.e 1.5 seconds)
+
+## Description
+The description allows you to write what you like, the only thing I'd like to note is that you can embed links like so:
+
+```
+[text](https://google.com)
+```
+would render as: [text](https://google.com)
+This allows you to link to creators' pages and any other links that you'd like to embed.
+It does NOT support full markdown.
+
+## Tags
+Create any tags you feel are relevant, relating to the content of the video, songs it contains, etc.
+Highlighted tags let you pick up to 3 tasgs to be showcased on the index.html page.
+
+# Sharing
+And that's it! You've now created a new video. If you would like to share the video, zip up the folder generated with the Folder ID in this structure:
+```
+videos/your-folder
+```
+And it's packaged! You can include as many folders as you'd like in this part as long as it's that same structure:
+```
+videos/your-folder
+videos/your-folder-2
+```
