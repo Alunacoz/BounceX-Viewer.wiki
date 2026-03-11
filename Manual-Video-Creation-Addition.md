@@ -1,3 +1,5 @@
+I HIGHLY suggest using the built in package creation in the manager to streamline this process.
+
 To manually add custom video content or create new packages, follow these steps:
 
 ### 1. Create Video Folder
