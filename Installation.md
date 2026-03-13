@@ -28,11 +28,11 @@ Note: On Mac, you may run into Gatekeeper. Right click StartWebsite.sh -> Open t
 
    **Windows:**
 
-Right click StartWebsite.ps1 and click "Run with Powershell"!
+Double Click StartWebsite.bat and if anything asks, allow it to run!
 
-Or in powershell:
+Or in a terminal:
    ```bash
-   StartWebsite.ps1
+   StartWebsite.bat
    ```
 
 If you do not have python, it will prompt you to install it. After it installs, close the window and restart StartWebsite.bat and it should work!
