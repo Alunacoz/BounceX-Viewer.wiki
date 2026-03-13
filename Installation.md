@@ -19,23 +19,23 @@ This starts both the main site AND the manager.
 
    **Linux & Mac:**
 
-Double click StartWebsite.sh or in a terminal:
+Double click ```StartWebsite.sh``` or in a terminal:
    ```bash
    chmod +x StartWebsite.sh
    ./StartWebsite.sh
    ```
-Note: On Mac, you may run into Gatekeeper. Right click StartWebsite.sh -> Open then confirm!
+Note: On Mac, you may run into Gatekeeper. Right click ```StartWebsite.sh``` -> Open then confirm!
 
    **Windows:**
 
-Double Click StartWebsite.bat and if anything asks, allow it to run!
+Double Click ```StartWebsite.bat``` and if anything asks, allow it to run!
 
 Or in a terminal:
    ```bash
    StartWebsite.bat
    ```
 
-If you do not have python, it will prompt you to install it. After it installs, close the window and restart StartWebsite.bat and it should work!
+If you do not have python, it will prompt you to install it. After it installs, close the window and restart ```StartWebsite.bat``` and it should work!
 
 This script automatically activates the virtual environment and starts the website.
 
