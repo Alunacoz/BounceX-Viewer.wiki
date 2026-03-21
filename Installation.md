@@ -6,6 +6,8 @@ Download the [Latest Release](https://github.com/Alunacoz/BounceX-Viewer/release
 
 You should download the latest Source code (zip), then unzip it where you'd like to install!
 
+You can also use the green code button to [download the cutting edge version of the viewer](https://github.com/Alunacoz/BounceX-Viewer/archive/refs/heads/main.zip)!
+
 ### Git clone (requires git to be installed, but smooth update experience)
 
 run `git clone https://github.com/Alunacoz/BounceX-Viewer.git` in a terminal/cmd in the directory you'd like to install from.
