@@ -1,6 +1,6 @@
 ## Download the files
 
-### Static download (no extra requirements, slightly worse update experience)
+### Static download (no extra requirements)
 
 Download the [Latest Release](https://github.com/Alunacoz/BounceX-Viewer/releases)!
 
@@ -8,7 +8,7 @@ You should download the latest Source code (zip), then unzip it where you'd like
 
 You can also use the green code button to [download the cutting edge version of the viewer](https://github.com/Alunacoz/BounceX-Viewer/archive/refs/heads/main.zip)!
 
-### Git clone (requires git to be installed, but smooth update experience)
+### Git clone (requires git to be installed)
 
 run `git clone https://github.com/Alunacoz/BounceX-Viewer.git` in a terminal/cmd in the directory you'd like to install from.
 
@@ -78,6 +78,14 @@ In the navigation bar of the website, open "Manager" and drag the .zip into the 
 You can drag the videos/playlists up and down to change the order they appear.
 
 And you're done! You now have everything set up and can import videos. If you would like to learn how to **manually** install videos or **create** new packages, go [here](https://github.com/Alunacoz/BounceX-Viewer/wiki/Making-New-Packages-(and-Manual-Video-Install)).
+
+## Updating:
+
+### Automatic (recommended!)
+Double click `Update.sh` or `Update.bat` for Mac/Linux and Windows respectively. It will prompt you to install git if you do not have it.
+
+### Manual
+Repeat the installation instructions for static download, but make sure not to overwrite any files named manifest.json!
 
 ## Troubleshooting:
 
