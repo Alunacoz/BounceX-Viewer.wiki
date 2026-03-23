@@ -82,7 +82,7 @@ And you're done! You now have everything set up and can import videos. If you wo
 ## Updating:
 
 ### Automatic (recommended!)
-Double click `Update.sh` or `Update.bat` for Mac/Linux and Windows respectively. It will prompt you to install git if you do not have it.
+Double click `Update.sh` or `Update.bat` for Mac/Linux and Windows respectively. It will prompt you to install git if you do not have it. You may have to restart the script after installing git. After that, it will simply get the newest version of the viewer!
 
 ### Manual
 Repeat the installation instructions for static download, but make sure not to overwrite any files named manifest.json!
