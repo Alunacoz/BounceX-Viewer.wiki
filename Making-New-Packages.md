@@ -34,8 +34,9 @@ Hard - Alunacoz
 Easy = Warmup, very low depth and/or slow overall.
 Medium = Normal, moderate speed, has full insertions but not many fast plunges (all the way in, all the way out)
 Hard = Like normal but slightly faster and/or features sections of high intensity plunges
-Extreme = Features extended sections of incredibly fast plunges
+Extreme = Features extended sections of incredibly fast plunges.
 Multi-Difficulty = If you have multiple paths and they are different difficulties, I recommend selecting this one.
+Extreme+ = Not an official difficulty, but it describes a path that could be harmful to the body. Typically EXTREMELY fast (350+ BPM) plunges. I would caution the viewer in the description if this matches your path.
 ```
 - Song Quantity, number of songs:
 ```
