@@ -38,14 +38,19 @@ For example if the website's address is `http://123.456.7.89:8000`, then the loc
 Note: By default, it uses these settings which are the maximum settings in the OSSM-Sauce App:
 
 Max Speed = 25000 Steps/s
+
 Max Acceleration: 500000 Steps/s^2
+
 Range min = 0%
+
 Range max = 100%
+
 Syncing speed = 1000 Steps/s
+
 Sync offset = 0
 
 I would HIGHLY recommend installing the OSSM-Sauce App to get an understanding and feel of what these settings do and finding your ideal setup.
 
-If you find that certain, very fast sections do not play correctly, please adjust the settings to be higher, but **_please be careful when adjusting._**
+If you find that certain, very fast sections do not play correctly, you may adjust the settings to be higher, but **_please be careful when adjusting._**
 
 Syncing speed refers to the speed at which the machine will "snap" into place when moving through a video.
